@@ -1,0 +1,16 @@
+body {
+  background: #121212;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+}
+form input, form button {
+  margin: 6px;
+  padding: 10px;
+  border-radius: 8px;
+}
+button {
+  background-color: #51759c;
+  color: white;
+  cursor: pointer;
+}
